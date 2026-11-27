@@ -82,16 +82,29 @@ _Mainly in order of appearance, grouped for clarity_
     * [4:1] too?
 * Crown of life [2:10] [3:11]
     * Either ticket into heaven, or your rewards in heaven.
+* Holy city / new jerusalem [3:12] [21:2]
+    * Bride - maybe equivalent to his church, wife of the lamb
+    * Jewel / jasper / crystal clear
+    * High Wall
+        * 12 foundations named the 12 apostles
+            * Decorated with jasper, sapphire, agate, emerald, onyx, ruby, chrysolite, beryl, topaz, turquoise, jacinth, amethyst.
+        * 144 cubits thick (cubit=18") = 12 tribes*12 apostles = 6,584cm = 65m
+        * Made of jasper
+    * 12 gates + gate-angels
+        * Each gate named a tribe of israel
+        * 3 per compass direction
+        * Gates made of a single pearl
+        * Never shut because never night
+    * 12000 stadia cube 2200km eg melb-cairns
+    * City made of gold
+    * Nations will walk by its light so there will still be other places? 21:24
+    * Outside are sinners 22:15 (i thought they were in the sulphur lake?)
+* Gold / White clothes / Eye-salve [3:18]
+    * Laodicea was famous and rich from banking+wool+eye salve
+    * God is saying forget that; they should get his pure spiritual gold to fix their spiritual poverty, his white (wool) clothes to fix spiritual nakedness, his spiritual eye salve to fix spiritual blindness.
 
 TODO flesh out below:
 
-* New Jerusalem [3:12](https://www.bible.com/bible/113/REV.3.NIVUK)
-* Fire-refined Gold [3:18](https://www.bible.com/bible/113/REV.3.NIVUK)
-* White clothes robes [3:18](https://www.bible.com/bible/113/REV.3.NIVUK)
-    * Fine linen stands for the righteous acts of God’s holy people 19:8
-* Eye-salve [3:18](https://www.bible.com/bible/113/REV.3.NIVUK)
-* Throne [4:2](https://www.bible.com/bible/113/REV.4.NIVUK)
-    * v8+9 says lord god almighty sits on the throne
 * 24 thrones+elders [4:4](https://www.bible.com/bible/113/REV.4.NIVUK)
     * Worship god on the throne
 * Sea of Glass [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
@@ -334,23 +347,6 @@ TODO flesh out below:
     * Records what people had done
 * New heaven + earth 21:1
     * No more sea?
-* Holy city / new jerusalem 21:2
-    * Bride - maybe equivalent to his church, wife of the lamb
-    * Jewel / jasper / crystal clear
-    * High Wall
-        * 12 foundations named the 12 apostles
-            * decorated with jasper, sapphire, agate, emerald, onyx, ruby, chrysolite, beryl, topaz, turquoise, jacinth, amethyst.
-        * 144 cubits thick (cubit=18") = 12 tribes*12 apostles = 6,584cm = 65m
-        * Made of jasper
-    * 12 gates + gate-angels
-        * Each gate named a tribe of israel
-        * 3 per compass direction
-        * Gates made of a single pearl
-        * Never shut because never night
-    * 12000 stadia cube 2200km eg melb-cairns
-    * City made of gold
-    * Nations will walk by its light so there will still be other places? 21:24
-    * Outside are sinners 22:15 (i thought they were in the sulphur lake?)
 * Spring of water of life 21:6
 * River of water of life 22:1
     * From throne of god/lamb down middle of city street
