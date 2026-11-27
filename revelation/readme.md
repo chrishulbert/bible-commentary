@@ -102,11 +102,13 @@ _Mainly in order of appearance, grouped for clarity_
 * Gold / White clothes / Eye-salve [3:18]
     * Laodicea was famous and rich from banking+wool+eye salve
     * God is saying forget that; they should get his pure spiritual gold to fix their spiritual poverty, his white (wool) clothes to fix spiritual nakedness, his spiritual eye salve to fix spiritual blindness.
+* 24 thrones + elders [4:4](https://www.bible.com/bible/113/REV.4.NIVUK)
+    * Worship God on the throne
+    * 12 tribes + 12 apostles?
+    * 24 priests / worship leaders like 1 Chronicles 24 ?
 
 TODO flesh out below:
 
-* 24 thrones+elders [4:4](https://www.bible.com/bible/113/REV.4.NIVUK)
-    * Worship god on the throne
 * Sea of Glass [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
 * 4 Worship-creatures [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
     * Lion, ox, man-faced creature, eagle
