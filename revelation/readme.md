@@ -1,0 +1,362 @@
+# Bestiary of Metaphors in The Revelation to John of Patmos
+
+## Work in progress
+
+![Jesus](1.webp)
+
+_Mainly in order of appearance, grouped for clarity_
+
+* Seven Churches / Spirits / Lamps [1:4](https://www.bible.com/bible/113/REV.1.NIVUK)
+    * Golden Lampstands [1:12, 20](https://www.bible.com/bible/113/REV.1.NIVUK)
+        * Are the seven churches (said explicitly)
+        * Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia and Laodicea.
+        * All in modern west Turkey.
+        * 4:5 'these lamps _are_ the seven spirits'.
+    * Seven Spirits [3:1] are the lamps [4:5]
+    * Are jesus' eyes 5:6
+* Seven Stars/Angels [1:16, 20](https://www.bible.com/bible/113/REV.1.NIVUK)
+    * Are the angels of the seven churches
+* Jesus
+    * Voice like a trumpet [1:10]
+        * 4:1 - Some say maybe an angel because Jesus is separate in ch5
+            * But it says 'the voice _i first heard_' implying the same voice.
+    * Son of Man [1:13](https://www.bible.com/bible/113/REV.1.NIVUK)
+        * Jesus
+        * Robe ?
+        * Golden sash?
+        * Wooly snow-white hair ?
+        * Fire eyes?
+        * Bronze glowing feet?
+        * Rushing water feet?
+        * Sun face?
+    * Sword-mouth 1:13
+        * Sword of my mouth [2:16](https://www.bible.com/bible/113/REV.2.NIVUK)
+    * Morning Star [2:28] [22:16]
+    * White horse rider 19:11
+        * Same as seal 1 white horse?
+        * Rider called faithful and true
+        * Name is word of god 19:13 (jesus is the word right?)
+            * John 1:1-14 "The Word was God, The Word became flesh"
+        * Robe dipped blood
+        * Mouth has sword to strike nations 19:15
+        * King of kings and lord of lords on thigh for some reason
+    * Lion of the tribe of Judah, the Root of David [5:5](https://www.bible.com/bible/113/REV.5.NIVUK)
+        * Is able to open the 7-sealed scroll from 5:1
+        * Jesus is the root of david and the morning star 22:16
+    * Lamb [5:6](https://www.bible.com/bible/113/REV.5.NIVUK)
+        * Seven horns
+            * Horns mean power/strength, seven means perfect, thus perfect power.
+        * Seven eyes which are the seven spirits
+        * v9 says the lamb is the lion/root because can open scroll+seals        
+        * Lamb has book of life 13:8 20:12
+            * List of people belonging to god
+    * Has the Key of David [3:7](https://www.bible.com/bible/113/REV.3.NIVUK)
+        * Isaiah 22:22
+        * Signifies authority
+        * Shows Jesus is king in the line of david
+* Lord God
+    * Alpha and Omega [1:8](https://www.bible.com/bible/113/REV.1.NIVUK)
+        * Beginning and end of all things
+* Hades [1:18](https://www.bible.com/bible/113/REV.1.NIVUK) 
+    * Not hell, like a waiting room
+    * Greek Hades = Hebrew Sheol (septuagint confirms)
+    * Where unsaved people wait after death until judgement day?
+    * People pulled out of hades, judged, and thrown to lake of sulphur 20:13
+    * Hades itself thrown into lake 20:14
+* Tree of life in the paradise of God [2:7](https://www.bible.com/bible/113/REV.2.NIVUK)
+    * Next to river of water of life 22:1
+    * 12 crops of fruit each month [22:2]
+    * Leaves for healing nations
+    * Represents eternal life?
+* Hidden manna [2:17](https://www.bible.com/bible/113/REV.2.NIVUK)
+    * Memorial of Gods provision hidden in the ark [Exodus 16:32-34]
+    * Because they should not eat idol-offerings [2:14], and instead trust God to provide food.
+* White stone [2:17](https://www.bible.com/bible/113/REV.2.NIVUK)
+    * Juries in roman courts voted innocent with a white stone, god forgives us
+    * New name that only receivers know [2:17] might mean jesus' new name [3:12] that nobody knows [19:22].
+        * Or maybe God giving believers a new identity. [Isaiah 62:2]
+* Open Door [3:8](https://www.bible.com/bible/113/REV.3.NIVUK)
+    * Jesus has the key to open this door [3:7]
+    * Probably the door is access to gods kingdom (hence opened needing king david's key)
+    * Maybe door to evangelise [1 Corinthians 16:9]
+    * [4:1] too?
+* Crown of life [2:10] [3:11]
+    * Either ticket into heaven, or your rewards in heaven.
+
+TODO flesh out below:
+
+* New Jerusalem [3:12](https://www.bible.com/bible/113/REV.3.NIVUK)
+* Fire-refined Gold [3:18](https://www.bible.com/bible/113/REV.3.NIVUK)
+* White clothes robes [3:18](https://www.bible.com/bible/113/REV.3.NIVUK)
+    * Fine linen stands for the righteous acts of God’s holy people 19:8
+* Eye-salve [3:18](https://www.bible.com/bible/113/REV.3.NIVUK)
+* Throne [4:2](https://www.bible.com/bible/113/REV.4.NIVUK)
+    * v8+9 says lord god almighty sits on the throne
+* 24 thrones+elders [4:4](https://www.bible.com/bible/113/REV.4.NIVUK)
+    * Worship god on the throne
+* Sea of Glass [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
+* 4 Worship-creatures [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
+    * Lion, ox, man-faced creature, eagle
+    * Covered in eyes front and back
+    * 6 wings
+    * Continual worship
+* 7-sealed scroll [5:1](https://www.bible.com/bible/113/REV.5.NIVUK)
+* Incense bowls [5:8](https://www.bible.com/bible/113/REV.5.NIVUK)
+    * Prayers from gods people (explicit)
+* Horses etc
+    * Seal 1: White horse [6:2](https://www.bible.com/bible/113/REV.6.NIVUK)
+        * Rider
+        * Weapon: Bow
+        * Crown
+        * Conqueror            
+    * Seal 2: Red horse v4
+        * Weapon: Sword
+        * Makes people kill each other
+    * Seal 3: Black horse v5
+        * Weapon: scales
+        * Wheat / barley / oil / wine
+    * Seal 4: Pale horse v8
+        * Rider's name: Death
+        * Hades following (is hades a person not a place?)
+    * Seal 5: Martyrs
+        * Under an altar?
+        * White robe
+    * Seal 6: Earthquake
+        * Black sun
+        * Blood red moon
+        * Stars falling
+    * Seal 7 later...
+* Day of wrath [6:17]
+* 4 angels [7:1]
+    * Corners of earth
+    * Holding back wind
+* East angel [7:2]
+* Seal of living god [7:2]
+* Forehead-seals [7:3]
+* The 144k [7:4]
+    * Virgins? [14:4]
+* Great multitude [7:9]
+    * From the tribulation
+* Palm branches [7:9]
+* Living-water springs [7:17]
+* Seal 7: The 7 angels get trumpets [8:1]
+    * Another angel with golden censer (incense-burner) and incense
+    * Golden altar
+        * Has 4 horns 9:13
+* Trumpets:
+    * 1: hail+fire+blood burns the earth 8:7
+    * 2: meteor hits the sea 8:8
+    * 3: wormwood star hits the rivers 8:10
+    * 4: sun+moon+stars darkens 1/3 8:12
+    * 5+6+7 are the '3 woes'
+* Eagle of Woe 8:13
+* 3 woes:
+    * trumpet 5: one star with key 9:1
+        * Key to the shaft of the abyss 9:1
+            * Same as 20:1 ?
+        * Locusts 9:3
+            * Crowns
+            * Human faces
+            * Womens hair
+            * Lions teeth
+            * Iron breastplates
+            * Scorpion tail
+        * 5 months of torture 9:5
+    * trumpet 6: releasing the 4 angels from euphrates
+        * Are these the 4 wind-angels?
+        * kill 1/3 humans
+* Abaddon/Apollyon/Destroyer/Angel of the abyss/King of the locusts
+* Mounted troops 9:16
+    * Related to the 4 angels from euphrates?
+    * Red+blue+yellow breastplates
+    * Fire-breathing Lion heads on the horses
+    * Snake-heads on the horses' tails
+* Angel with little scroll 10:1
+    * Cloud robe
+    * Rainbow above head
+    * Sun-face
+    * Pillars for legs
+* Seven thunders 10:3
+* The mystery of god 10:7
+* Little scroll 10:8
+    * Sweet taste
+    * Sour stomach
+    * It makes him prophesy?
+* The 42 months 11:2
+    * Gentiles will trample the holy city
+* The 2 witnesses/olive trees/lampstands 11:3
+    * Prophesy for 1260 days
+    * Breathe fire on their enemies
+* Abyss 11:7 20:3
+* The beast from the abyss 11:7
+    * Is this abaddon the locust-king ?
+    * Same as sea-beast 17:8?
+* The great city 11:8
+    * figuratively sodom
+    * figuratively egypt
+    * rules the kings of earth
+    * sits on 7 hills?
+        * Probable ancient rome because it was known as 'city of seven hills'
+    * Sea port? 17:19 and where the sea-beast emerges?
+    * Is the great prostitute 17:18
+    * Judged because she judged gods people
+* The 3.5 days 11:9
+    * Death of the 2 witnesses
+    * No burial
+    * Resurrected after 3.5d
+* The severe earthquake 11:13
+* 7th trumpet / 3rd woe 11:15
+    * God begins to reign
+    * first job when reigning: Time for judging the dead
+* The woman 12:1
+    * Probably israel (because jesus was born of israelite heritage, and has crown of 12, 12 tribes?)
+    * Maybe mary (because pregnant)
+    * sun-clothed
+    * moon underfoot 12:1
+        * Underfoot = She has dominion over the moon
+        * Moon = hard to say what means, lots of unconvincing options.
+    * Crown of 12 stars (tribes likely / apostles maybe)
+    * Pregnant with son who is Jesus because of iron scepter / rod 12:5 19:15
+    * Given 2 wings of great eagle to escape [12:14]
+        * Symbol of gods provision for protection
+    * Woman fled to wilderness for 1260 days looked after by god
+        * Same 1260 as the 2 witnesses?
+        * Are the 2 witnesses the woman and the son?
+        * time, times, and half a time eg 3.5 or 4.5 or 5.5
+        * 1260 / 3.5 = 360 days in a year = common back then
+* Red dragon/snake/devil/satan/the accuser [12:3]
+    * 7 heads
+    * 7 crowns
+    * 10 horns
+    * Tail swept 1/3 stars out of sky to earth
+        * Has angels v7
+    * Devouring child
+    * Woman's Son male rule all nations with iron scepter / iron rod
+        * Same as jesus 19:15
+    * Child taken to god
+    * Spews a river that earth swallows 12:15
+* Michael 12:7
+    * Angel leader
+* Main/Sea Beast 13:1
+    * Not the dragon
+    * Pretty sure this is the 'main' beast when it isn't made specific later.
+    * 10 horns + crowns
+        * 10 kings not yet given a kingdom 17:12
+        * Will have 1 hour authority
+            * Is this the hour of gods judgement? [14:7]
+            * Is this the hour that babylon is destroyed in? [18:17]
+        * Will hate the prostitute 17:16
+    * 7 blasphemous heads
+        * One fatal sword wound but healed
+        * 7 heads are hills where great prostitute sits 17:9
+        * 7 heads are 7 kings 17:10
+            * 5 fallen
+            * 1 'is' eg currently reigning?
+            * 1 is coming but will be brief
+    * Leopard body?
+    * Bear feet
+    * Lion mouth
+    * Subordinate to dragon, given power/throne/authority
+    * 42 months of authority = 3.5y
+    * 17:3
+* Seconday/Earth beast, false prophet 13:11
+    * 2 horns like lamb
+    * Spoke like dragon
+    * Subordinate to sea-beast
+    * Makes signs eg fire fall v13
+    * Probably the 'false prophet'
+    * Deceives using signs
+    * Makes animated image of first beast
+    * Requires everyone have mark on right hand or forehead
+        * Name of beast/number of its name/number of a man/666
+* Mount Zion [14:1]
+* The New Song [14:2]
+    * Nobody else could learn it
+* The Hour of His Judgement [14:7]
+* Babylon the great [14:8] 16:19 18:2
+    * Is the great prostitute / great city
+    * Cargoes of gold/silver/stones/fabric/wood/slaves/etc 18:11
+    * Killed gods people 18:24
+* Cup of Wrath [14:10]
+* Sickle [14:14]
+* Harvest [14:15]
+* Grapes [14:18]
+    * Winepress
+    * 1600 stadia
+* 7 Angels bringing 7 plagues [15:1]
+    * Clean linen, golden sashes
+* Sea of glass glowing with fire [15:2]
+* Temple / tabernacle of covenant law [15:5]
+* 7 golden bowls of wrath [15:7]
+    * 1 - Sores 16:2
+    * 2 - Blood seas 16:3
+    * 3 - Blood rivers 16:4
+        * Payback for the blood of martyrs
+    * 4 - Scorching sun 16:8
+        * They refused to repent, implying god was still accepting repentance
+    * 5 - Darkness 16:10
+    * 6 - Drought of Euphrates 16:12
+        * Kings of East 16:12
+        * 3 impure frog-spirits 16:13
+             * Out of mouth of dragon, beast, and false prophet
+             * Demonic
+             * Do signs
+             * False prophet 16:13
+    * 7 - Earthquake 16:18
+        * Great city 3 parts (jew/christian/islam?)
+        * 40kg hail 16:21
+* Armagedddon kings gathering place 16:16
+* Great Prostitute 17:1
+    * Adultery signifies not being with god?
+    * Golden cup full of filth 17:4
+    * She is babylon
+    * mother of prostitutes and abominations
+    * Drunk on blood of martyrs
+    * Is the great city that rules the earth 17:18
+* Wedding supper 19:9
+* Birds' great supper 19:17
+    * Sent from angel
+    * Eat kings/people who warred with jesus 19:21
+* False prophet
+    * Did signs for beast, deluded those who had mark
+* Fiery lake of sulphur 19:20
+    * Beast and false prophet thrown in initially
+    * Satan thrown in later 20:10
+    * Tormented forever - their final place?
+    * Death and hades thrown in 20:14
+    * Unsaved thrown in 20:15 for second death 21:8
+* Great chain 20:1
+* 1000 years 20:2
+    * Satan in abyss for 1000 then released briefly
+    * Only the beheaded brought to life for this time: first resurrection
+* Gog and Magog 20:8
+* Books 20:12
+    * Records what people had done
+* New heaven + earth 21:1
+    * No more sea?
+* Holy city / new jerusalem 21:2
+    * Bride - maybe equivalent to his church, wife of the lamb
+    * Jewel / jasper / crystal clear
+    * High Wall
+        * 12 foundations named the 12 apostles
+            * decorated with jasper, sapphire, agate, emerald, onyx, ruby, chrysolite, beryl, topaz, turquoise, jacinth, amethyst.
+        * 144 cubits thick (cubit=18") = 12 tribes*12 apostles = 6,584cm = 65m
+        * Made of jasper
+    * 12 gates + gate-angels
+        * Each gate named a tribe of israel
+        * 3 per compass direction
+        * Gates made of a single pearl
+        * Never shut because never night
+    * 12000 stadia cube 2200km eg melb-cairns
+    * City made of gold
+    * Nations will walk by its light so there will still be other places? 21:24
+    * Outside are sinners 22:15 (i thought they were in the sulphur lake?)
+* Spring of water of life 21:6
+* River of water of life 22:1
+    * From throne of god/lamb down middle of city street
+    * Tree of life each side
+    * Evangelistic outreach asking thirsty people to come and take the water 22:17
+* No more curse 22:3
+* Gods name on foreheads 22:4
+* Robes 22:14
+    * Robe signifies holy works? Washing them 22:14 eg cleaning up the sin in your life?
