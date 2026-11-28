@@ -106,15 +106,24 @@ _Mainly in order of appearance, grouped for clarity_
     * Worship God on the throne
     * 12 tribes + 12 apostles?
     * 24 priests / worship leaders like 1 Chronicles 24 ?
+* Sea of Glass/Crystal [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
+    * The blue pavement in God's throneroom / ceiling for creatures below
+    * Ezekiel 1:22-26
+    * Exodus 24:10
+* 4 Worship-creatures / Cherubim [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
+    * Lion, ox, man-faced creature, eagle, similar to Ezekiel 10:14
+    * Covered in eyes front and back, just like [Ezekiel 10:12]
+    * 6 wings
+    * Continual worship
+    * Worship leaders to the 24
+    * Cherubs/Cherubim? [Ezekiel 10] seems to match.
+        * Throne-attendants / bearers
+        * Guards
+        * Protectors of eden 
+        * A type of angel (debated)
 
 TODO flesh out below:
 
-* Sea of Glass [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
-* 4 Worship-creatures [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
-    * Lion, ox, man-faced creature, eagle
-    * Covered in eyes front and back
-    * 6 wings
-    * Continual worship
 * 7-sealed scroll [5:1](https://www.bible.com/bible/113/REV.5.NIVUK)
 * Incense bowls [5:8](https://www.bible.com/bible/113/REV.5.NIVUK)
     * Prayers from gods people (explicit)
