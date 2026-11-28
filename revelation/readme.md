@@ -126,35 +126,45 @@ _Mainly in order of appearance, grouped for clarity_
 * Incense bowls [5:8](https://www.bible.com/bible/113/REV.5.NIVUK)
     * Prayers from gods people (explicit)
     * Prayers are a pleasing offering smelling sweet to God
-
-TODO flesh out below:
-
 * 7-sealed scroll [5:1](https://www.bible.com/bible/113/REV.5.NIVUK)
     * Gods plan for the end times
     * Perhaps it's the same scroll from [Daniel 12]
-* Horses etc
-    * Seal 1: White horse [6:2](https://www.bible.com/bible/113/REV.6.NIVUK)
-        * Rider
-        * Weapon: Bow
-        * Crown
-        * Conqueror            
-    * Seal 2: Red horse v4
-        * Weapon: Sword
-        * Makes people kill each other
-    * Seal 3: Black horse v5
-        * Weapon: scales
-        * Wheat / barley / oil / wine
-    * Seal 4: Pale horse v8
-        * Rider's name: Death
-        * Hades following (is hades a person not a place?)
+    * Only jesus is worthy to break the seals.
+* Seals:
+    * Horses:
+        * Seal 1: White horse [6:2](https://www.bible.com/bible/113/REV.6.NIVUK)
+            * Rider
+            * This rider is debatably Jesus because he also has a white horse [19:11]
+            * Weapon: Bow
+            * Crown
+            * Conqueror            
+        * Seal 2: Red horse v4
+            * Weapon: Sword
+            * Makes people kill each other
+            * Color of blood
+            * Represents: War
+        * Seal 3: Black horse v5
+            * Weapon: scales
+            * Wheat / barley becoming expensive, eg poor people's food
+            * Oil / wine not expensive, eg rich people's food is unaffected
+            * Represents: Famine
+        * Seal 4: Pale horse v8
+            * Rider's name: Death
+            * Hades following (is hades a person not a place?)
     * Seal 5: Martyrs
-        * Under an altar?
-        * White robe
-    * Seal 6: Earthquake
+        * Under an altar represents their blood was sacrificed to god
+        * White robes 
+    * Seal 6: Earthquake [6:12]
         * Black sun
         * Blood red moon
-        * Stars falling
+        * Heavens disappeared like a scroll when it is rolled up [6:14]
+            * Matches Lords day of vengeance [Isaiah 34:4]
+        * Matches "The day of the Lord" [Joel 2:31]
+
+TODO flesh out below:
+
     * Seal 7 later...
+
 * Day of wrath [6:17]
 * 4 angels [7:1]
     * Corners of earth
