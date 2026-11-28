@@ -113,7 +113,9 @@ _Mainly in order of appearance, grouped for clarity_
 * 4 Worship-creatures / Cherubim [4:6](https://www.bible.com/bible/113/REV.4.NIVUK)
     * Lion, ox, man-faced creature, eagle, similar to Ezekiel 10:14
     * Covered in eyes front and back, just like [Ezekiel 10:12]
+        * Vigilant guards of gods throneroom
     * 6 wings
+        * Maybe like how seraphim have 2 to fly, 2 to cover feet, 2 to cover face [Isaiah 6:2]
     * Continual worship
     * Worship leaders to the 24
     * Cherubs/Cherubim? [Ezekiel 10] seems to match.
@@ -121,12 +123,15 @@ _Mainly in order of appearance, grouped for clarity_
         * Guards
         * Protectors of eden 
         * A type of angel (debated)
+* Incense bowls [5:8](https://www.bible.com/bible/113/REV.5.NIVUK)
+    * Prayers from gods people (explicit)
+    * Prayers are a pleasing offering smelling sweet to God
 
 TODO flesh out below:
 
 * 7-sealed scroll [5:1](https://www.bible.com/bible/113/REV.5.NIVUK)
-* Incense bowls [5:8](https://www.bible.com/bible/113/REV.5.NIVUK)
-    * Prayers from gods people (explicit)
+    * Gods plan for the end times
+    * Perhaps it's the same scroll from [Daniel 12]
 * Horses etc
     * Seal 1: White horse [6:2](https://www.bible.com/bible/113/REV.6.NIVUK)
         * Rider
@@ -233,13 +238,15 @@ TODO flesh out below:
     * God begins to reign
     * first job when reigning: Time for judging the dead
 * The woman 12:1
-    * Probably israel (because jesus was born of israelite heritage, and has crown of 12, 12 tribes?)
-    * Maybe mary (because pregnant)
-    * sun-clothed
-    * moon underfoot 12:1
-        * Underfoot = She has dominion over the moon
-        * Moon = hard to say what means, lots of unconvincing options.
+    * Probably Israel (because jesus was born of israelite heritage, and has crown of 12, 12 tribes?)
+    * Refers to Sun/Moon/11 stars in [Genesis 37](https://www.bible.com/bible/111/GEN.37.NIV)
+        * Sun = Dad (Jacob aka Israel), Moon = Mum / Rachel, 11 = brothers / tribes of israel - 12th star would be Joseph himself [Gen 37:10]
+    * Sun-clothed (probably Jacob/Israel)
+    * Moon underfoot 12:1
+        * Moon = Probably Rachel
+        * Underfoot normally means dominion, but if it's his mum... hmm.
     * Crown of 12 stars (tribes likely / apostles maybe)
+    * Some say it's Mary because pregnant with Jesus, but Israel also birthed Jesus too.
     * Pregnant with son who is Jesus because of iron scepter / rod 12:5 19:15
     * Given 2 wings of great eagle to escape [12:14]
         * Symbol of gods provision for protection
