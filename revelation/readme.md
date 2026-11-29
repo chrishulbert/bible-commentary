@@ -133,39 +133,49 @@ _Mainly in order of appearance, grouped for clarity_
 * Seals:
     * Horses:
         * Seal 1: White horse [6:2](https://www.bible.com/bible/113/REV.6.NIVUK)
-            * Rider
             * This rider is debatably Jesus because he also has a white horse [19:11]
+            * Rider
             * Weapon: Bow
             * Crown
             * Conqueror            
         * Seal 2: Red horse v4
+            * Represents: War
             * Weapon: Sword
             * Makes people kill each other
             * Color of blood
-            * Represents: War
         * Seal 3: Black horse v5
+            * Represents: Famine
             * Weapon: scales
             * Wheat / barley becoming expensive, eg poor people's food
             * Oil / wine not expensive, eg rich people's food is unaffected
-            * Represents: Famine
         * Seal 4: Pale horse v8
+            * Represents: Death
             * Rider's name: Death
             * Hades following (is hades a person not a place?)
     * Seal 5: Martyrs
         * Under an altar represents their blood was sacrificed to god
         * White robes 
-    * Seal 6: Earthquake [6:12]
+    * Seal 6: The Day of the Lords Vengeance [6:12]
+        * Earthquake
         * Black sun
         * Blood red moon
+        * Day of God+Lamb's wrath [6:17]
         * Heavens disappeared like a scroll when it is rolled up [6:14]
-            * Matches Lords day of vengeance [Isaiah 34:4]
+            * Matches "Lords day of vengeance" [Isaiah 34:4]
         * Matches "The day of the Lord" [Joel 2:31]
+    * Seal 7: The 7 angels get trumpets [8:1]
+        * These are the angels "who stand before God" like Michael/Gabriel eg [Luke 1:19]
+        * Maybe call them 'archangels' (perhaps there's only 1 of those: michael) or 'chief angels'.
+        * Probably not the 7 angels of the 7 churches mentioned in [1:20]
+        * Yet another angel with golden censer (incense-burner) and incense
+            * Most think this isn't any specific angel
+            * Incense represents either prayers, or Jesus' mediation added to our prayers to make them acceptable to God.
+        * Golden altar
+            * Same altar as per [Exodus 30]
+            * Has 4 horns [9:13]
 
 TODO flesh out below:
 
-    * Seal 7 later...
-
-* Day of wrath [6:17]
 * 4 angels [7:1]
     * Corners of earth
     * Holding back wind
@@ -178,10 +188,6 @@ TODO flesh out below:
     * From the tribulation
 * Palm branches [7:9]
 * Living-water springs [7:17]
-* Seal 7: The 7 angels get trumpets [8:1]
-    * Another angel with golden censer (incense-burner) and incense
-    * Golden altar
-        * Has 4 horns 9:13
 * Trumpets:
     * 1: hail+fire+blood burns the earth 8:7
     * 2: meteor hits the sea 8:8
