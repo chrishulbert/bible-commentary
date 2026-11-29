@@ -173,15 +173,19 @@ _Mainly in order of appearance, grouped for clarity_
         * Golden altar
             * Same altar as per [Exodus 30]
             * Has 4 horns [9:13]
+* 4 wind-angels [7:1]
+    * Holding back wind / destruction 
+    * 4 angels > 4 corners of the earth > means 'the whole world'.
+    * East angel [7:2]
+        * Represents that it is Gods Glory to show mercy on his people.
+        * Tells the 4 angels to wait until God's people are sealed
+        * East = direction God's glory comes from [Ezekiel 43:2]
+* Seal of living god on foreheads [7:2]
+    * Like a cattle brand, marked as belonging to God
+    * Secured against tampering?
 
 TODO flesh out below:
 
-* 4 angels [7:1]
-    * Corners of earth
-    * Holding back wind
-* East angel [7:2]
-* Seal of living god [7:2]
-* Forehead-seals [7:3]
 * The 144k [7:4]
     * Virgins? [14:4]
 * Great multitude [7:9]
