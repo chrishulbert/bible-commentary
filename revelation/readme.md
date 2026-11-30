@@ -193,11 +193,16 @@ _Mainly in order of appearance, grouped for clarity_
     * People who went thru the tribulation
     * Maybe the same as the 144k?
     * Maybe these are the gentiles vs the 144k jews?
+* Palm branches [7:9]
+    * Palm branches represent rejoicing/celebrating (victory?) at the time eg [John 12:13] [Leviticus 23:40]
+* Living-water springs/rivers [7:17]
+    * Represents eternal life: "It wells up to eternal life" [John 4]
+    * Represents holy spirit: "Whoever believes in me, rivers of living water will flow from within them." By this he meant the Spirit. [John 7:38-39]
+    * Flows from Gods throne [22:1]
+    * In practice, living-water means drinkable flowing water eg stream, not stagnant water eg pool.
 
 TODO flesh out below:
 
-* Palm branches [7:9]
-* Living-water springs [7:17]
 * Trumpets:
     * 1: hail+fire+blood burns the earth 8:7
     * 2: meteor hits the sea 8:8
