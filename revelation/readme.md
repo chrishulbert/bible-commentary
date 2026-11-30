@@ -183,13 +183,19 @@ _Mainly in order of appearance, grouped for clarity_
 * Seal of living god on foreheads [7:2]
     * Like a cattle brand, marked as belonging to God
     * Secured against tampering?
+    * The seal appears to be gods name written on foreheads [22:4]
+* The 144k [7:4]
+    * Likely represents more generically Gods faithful, likely not specifically Jewish tribes, because it omits 2 idolatrous tribes: Dan and Ephraim.
+    * "Virgins" [14:4] is metaphor for spiritual purity and faithfulness to God because bible usually calls unfaithfulness adultery, likely not literal celibacy.
+    * 12 usually means 'complete fullness of Gods people'
+    * So 1000 * 12 * 12 probably means 'the complete collection of people from every people group'.
+* Great multitude [7:9]
+    * People who went thru the tribulation
+    * Maybe the same as the 144k?
+    * Maybe these are the gentiles vs the 144k jews?
 
 TODO flesh out below:
 
-* The 144k [7:4]
-    * Virgins? [14:4]
-* Great multitude [7:9]
-    * From the tribulation
 * Palm branches [7:9]
 * Living-water springs [7:17]
 * Trumpets:
@@ -391,6 +397,5 @@ TODO flesh out below:
     * Tree of life each side
     * Evangelistic outreach asking thirsty people to come and take the water 22:17
 * No more curse 22:3
-* Gods name on foreheads 22:4
 * Robes 22:14
     * Robe signifies holy works? Washing them 22:14 eg cleaning up the sin in your life?
