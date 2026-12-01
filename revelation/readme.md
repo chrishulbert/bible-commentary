@@ -257,23 +257,28 @@ _Mainly in order of appearance, grouped for clarity_
 * Abaddon/Apollyon/Destroyer/Angel of the abyss/King of the locusts
     * Probably satan
     * Maybe the star/angel/fallen angel with the key from [9:1]
-
-TODO flesh out below:
-
-* Angel with little scroll 10:1
+* Angel with little book/scroll 10:1
     * Maybe Jesus
         * After all the bible talks of the 'angel of the lord' as Jesus.
     * Maybe a chief/arch angel
     * Cloud robe = clouds usually mean Gods presence
-    * Rainbow above head
-    * Sun-face
-    * Pillars for legs
-* Seven thunders 10:3
-* The mystery of god 10:7
-* Little scroll 10:8
-    * Sweet taste
-    * Sour stomach
-    * It makes him prophesy?
+    * Rainbow above head = gods covenant mercy/faithfulness/steadfast love (noah's ark); gods throne [4:3]
+    * Sun-face = Jesus had shining face like the sun in [1:16]; like moses' radiant face Exodus 34:29 = gods presence
+    * Fire-pillars for feet = Similar to jesus's feet of furnace-bronze [1:15]
+    * Standing on earth and sea = Claiming the whole earth [10:2]
+    * Seven peals of thunder 10:3
+        * Maybe the 7 thundering voices of God in [Psalm 29:3-9]
+            * Although "each with its own voice" hints 7 different personalities?
+            * Or the 'complete' voice of god (7=complete)
+        * "Keep secret what was said" [10:4] like "This man heard inexpressible things that no one is permitted to tell" [2 Cor 12:4]
+    * Eating the bittersweet scroll [10:9]
+        * Like Ezekiel eating a scroll [Ezekiel 3:3]
+        * Its like prophets need to internalise a message before prophesying it.
+        * Thus the scroll is John's commission (your mission, should you choose to accept it... mission impossible!)
+        * Sweet = good news of heaven, bitter = tough news of judgements.
+
+TODO flesh out below:
+
 * The 42 months 11:2
     * Gentiles will trample the holy city
 * The 2 witnesses/olive trees/lampstands 11:3
