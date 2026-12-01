@@ -200,39 +200,71 @@ _Mainly in order of appearance, grouped for clarity_
     * Represents holy spirit: "Whoever believes in me, rivers of living water will flow from within them." By this he meant the Spirit. [John 7:38-39]
     * Flows from Gods throne [22:1]
     * In practice, living-water means drinkable flowing water eg stream, not stagnant water eg pool.
+* Abyss / Bottomless Pit 9:1 11:7 20:3
+    * Jail for demons 
+        * "They [legion of demons] begged Him that He would not command them to go out into the abyss." [Luke 8:31]
+        * "The angels who abandoned their proper dwelling — these he has kept in darkness, bound with everlasting chains for judgment on the great Day" [Jude 6]
+* Trumpets
+    * 1st 4 = attacking nature, last 3 = attacking people = woes
+    * 1: Land: hail+fire+blood burns the earth/trees/grass 8:7
+        * 1/3rd only: partial judgement, as an invitation to repent
+        * Like the 7th egyptian plague [Exodus 9:18]
+        * Hail + falling sulfur/fire Seems to represent God's judgement via war/invasion eg [Isaiah 28:2] [Ezekiel 38:22]
+    * 2: Sea: Mountain thrown into the sea turns it to blood 8:8
+        * The mountain is Babylon, perfectly matching: "I will repay Babylon ... you destroying mountain ... I will roll you off the cliffs, and make you a burned-out mountain." Jeremiah 51:24-25
+        * Like the 1st egyptian blood-water plague [Exodus 7:20]
+    * 3: Rivers/springs: wormwood star hits the rivers 8:10
+        * Stars often represent angels. An angel falling from heaven might be satan falling?
+        * Burning like a torch makes it sound like a meteor?
+        * Turns drinking water to poison
+        * Matches? "Because they have walked after the baals, I will feed them wormwood and give them water of gall to drink." [Jer 9:14-15] KJV
+        * Opposite the living water in revelation
+    * 4: Sky: sun+moon+stars darkens 1/3 8:12
+        * Many verses showing skies darkening on day of the Lord [Joel 2:10; Isaiah 13:10; Ezekiel 32:7]
+    * Eagle of Woe [8:13]
+        * Probably an Angel messenger
+    * Trumpet 5 / Woe 1: Torment: Star with key [9:1]
+        * Star = angel:
+            * Probably a good angel
+                * Because angel in [20:1] has the key and binds satan
+            * Maybe a fallen angel
+        * Key to the shaft of the abyss 9:1
+            * Jesus's key [1:18] was given to this angel
+        * Locusts 9:3
+            * Probably demonic forces sent to attack those without the seal
+            * Crowns = authority; "what appeared to be" = fake; fake authority.
+            * Human faces = intelligent
+            * Womens hair = seductive
+            * Lions teeth = devouring ferocity
+            * Iron breastplates = near invulnerability
+            * Scorpion tail = painful not fatal stinging
+            * Have a king (abaddon) unlike "Locusts have no king" [Proverbs 30:27] = organised evil
+        * 5 months of torture 9:5
+            * Typical lifespan of locusts
+            * God limiting suffering
+    * Trumpet 6 / Woe 2: Death: releasing the 4 angels from euphrates
+        * The altar-voice is singular so likely Jesus answering prayers [9:13] https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/revelation-9-13.html
+        * Probably not the 4 wind-angels from [7:1] because these ones are in chains, maybe fallen angels?
+            * From euphrates = northern border of promised land = where most invasions come from
+        * 200M Mounted cavalry troops 9:16
+            * Related to the 4 angels from euphrates?
+            * Red+blue+yellow breastplates
+                * Made from the elements of judgement: sulphur, smoke, blood
+            * Fire-breathing Lion heads on the horses = strength + ferocity
+            * Snake-heads on the horses' tails = satan / deception / poison
+            * Kill 1/3 humans = God limiting judgement, not final, still open to repentance
+        * People won't repent of pharmakeia = sorcery + drugs + magic
+* Abaddon/Apollyon/Destroyer/Angel of the abyss/King of the locusts
+    * Probably satan
+    * Maybe the star/angel/fallen angel with the key from [9:1]
 
 TODO flesh out below:
 
-* Trumpets:
-    * 1: hail+fire+blood burns the earth 8:7
-    * 2: meteor hits the sea 8:8
-    * 3: wormwood star hits the rivers 8:10
-    * 4: sun+moon+stars darkens 1/3 8:12
-    * 5+6+7 are the '3 woes'
-* Eagle of Woe 8:13
-* 3 woes:
-    * trumpet 5: one star with key 9:1
-        * Key to the shaft of the abyss 9:1
-            * Same as 20:1 ?
-        * Locusts 9:3
-            * Crowns
-            * Human faces
-            * Womens hair
-            * Lions teeth
-            * Iron breastplates
-            * Scorpion tail
-        * 5 months of torture 9:5
-    * trumpet 6: releasing the 4 angels from euphrates
-        * Are these the 4 wind-angels?
-        * kill 1/3 humans
-* Abaddon/Apollyon/Destroyer/Angel of the abyss/King of the locusts
-* Mounted troops 9:16
-    * Related to the 4 angels from euphrates?
-    * Red+blue+yellow breastplates
-    * Fire-breathing Lion heads on the horses
-    * Snake-heads on the horses' tails
 * Angel with little scroll 10:1
-    * Cloud robe
+    * Maybe Jesus
+        * After all the bible talks of the 'angel of the lord' as Jesus.
+    * Maybe a chief/arch angel
+    * Cloud robe = clouds usually mean Gods presence
     * Rainbow above head
     * Sun-face
     * Pillars for legs
@@ -247,7 +279,6 @@ TODO flesh out below:
 * The 2 witnesses/olive trees/lampstands 11:3
     * Prophesy for 1260 days
     * Breathe fire on their enemies
-* Abyss 11:7 20:3
 * The beast from the abyss 11:7
     * Is this abaddon the locust-king ?
     * Same as sea-beast 17:8?
