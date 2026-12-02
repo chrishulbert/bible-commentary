@@ -276,20 +276,40 @@ _Mainly in order of appearance, grouped for clarity_
         * Its like prophets need to internalise a message before prophesying it.
         * Thus the scroll is John's commission (your mission, should you choose to accept it... mission impossible!)
         * Sweet = good news of heaven, bitter = tough news of judgements.
+* The temple [11]
+    * Measuring temple / counting believers: Marking for protection and ownership
+    * Outer court was for gentiles
+    * The 42 months city under heel [11:2]
+        * 3.5 years, same as [12:6 12:14 13:5] [Dan 7:25]
+            * "Broken 7" eg temporary, time limited by God
+        * Evildoers will trample the holy city, or perhaps half the church
+* The 2 witnesses/olive trees/lampstands 11:3
+    * Olive trees = olive oil, oil = Gods spirit [Zech 4:2-6]
+    * Needing 2 witnesses seems a biblical thing: "Testimony of two witnesses" [John 8:17] "Jesus sent them two by two" [Luke 10:1]
+    * Lampstands = light-bearers, like the 7 churches lampstands
+    * Sackcloth = suffering
+    * Prophesy for 1260 days / 3.5years
+    * The 2 are probably the church witnessing and suffering
+    * Breathe fire on their enemies / shutting the sky
+        * Like moses and elijah
+        * Eg carrying authority of law and prophets?
+    * Protected until testimony is done, then killed by the beast from the abyss [11:7]
+        * Same as sea-beast probably 17:8
+    * The [11:8] "great city" as different to the great city elsewhere in revelation 11:8
+        * Maybe Jerusalem: (my favoured theory)
+            * "Where the Lord was crucified" [11:8]
+            * "Figuratively/spirit of sodom" [11:8]
+                * Sodom = sin + god's judgement (demanding sex in [Genesis 19])
+                * Bible has precedent for calling Jerusalem/Judah 'sodom' [Isaiah 1:10] [Jeremiah 23:14] [Ezekiel 16:46-56]
+            * Context was already talking about Holy city [11:2]
+        * Maybe Rome: (i'm not so sure)
+            * "Great city" means babylon elsewhere in revelation [18:10] [18:21]
+        * "Spirit of egypt" [11:8]
+            * Egypt = oppression + slavery + hard heart which could be either rome or jerusalem [Exodus]
 
 TODO flesh out below:
-
-* The 42 months 11:2
-    * Gentiles will trample the holy city
-* The 2 witnesses/olive trees/lampstands 11:3
-    * Prophesy for 1260 days
-    * Breathe fire on their enemies
-* The beast from the abyss 11:7
-    * Is this abaddon the locust-king ?
-    * Same as sea-beast 17:8?
-* The great city 11:8
-    * figuratively sodom
-    * figuratively egypt
+    
+* Great city = babylon = rome
     * rules the kings of earth
     * sits on 7 hills?
         * Probable ancient rome because it was known as 'city of seven hills'
@@ -320,8 +340,9 @@ TODO flesh out below:
     * Woman fled to wilderness for 1260 days looked after by god
         * Same 1260 as the 2 witnesses?
         * Are the 2 witnesses the woman and the son?
-        * time, times, and half a time eg 3.5 or 4.5 or 5.5
+        * time, times, and half a time = 3.5 years [Daniel 7:25]
         * 1260 / 3.5 = 360 days in a year = common back then
+        * 3.5 = half of seven = known as "broken seven" = broken / incomplete / temporary / time that is limited by God
 * Red dragon/snake/devil/satan/the accuser [12:3]
     * 7 heads
     * 7 crowns
@@ -357,7 +378,7 @@ TODO flesh out below:
     * Subordinate to dragon, given power/throne/authority
     * 42 months of authority = 3.5y
     * 17:3
-* Seconday/Earth beast, false prophet 13:11
+* Seconday/Earth beast aka false prophet 13:11
     * 2 horns like lamb
     * Spoke like dragon
     * Subordinate to sea-beast
