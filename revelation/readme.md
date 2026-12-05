@@ -102,7 +102,7 @@ _Mainly in order of appearance, grouped for clarity_
 * Gold / White clothes / Eye-salve [3:18]
     * Laodicea was famous and rich from banking+wool+eye salve
     * God is saying forget that; they should get his pure spiritual gold to fix their spiritual poverty, his white (wool) clothes to fix spiritual nakedness, his spiritual eye salve to fix spiritual blindness.
-* 24 thrones + elders [4:4](https://www.bible.com/bible/113/REV.4.NIVUK)
+* 24 thrones + elders [4:4] [11:16]
     * Worship God on the throne
     * 12 tribes + 12 apostles?
     * 24 priests / worship leaders like 1 Chronicles 24 ?
@@ -254,6 +254,9 @@ _Mainly in order of appearance, grouped for clarity_
             * Snake-heads on the horses' tails = satan / deception / poison
             * Kill 1/3 humans = God limiting judgement, not final, still open to repentance
         * People won't repent of pharmakeia = sorcery + drugs + magic
+    * Trumpet 7 / Woe 3 [11:15]
+        * God and Jesus' reign begins
+        * 7 = completion
 * Abaddon/Apollyon/Destroyer/Angel of the abyss/King of the locusts
     * Probably satan
     * Maybe the star/angel/fallen angel with the key from [9:1]
@@ -306,26 +309,13 @@ _Mainly in order of appearance, grouped for clarity_
             * "Great city" means babylon elsewhere in revelation [18:10] [18:21]
         * "Spirit of egypt" [11:8]
             * Egypt = oppression + slavery + hard heart which could be either rome or jerusalem [Exodus]
-
-TODO flesh out below:
-    
-* Great city = babylon = rome
-    * rules the kings of earth
-    * sits on 7 hills?
-        * Probable ancient rome because it was known as 'city of seven hills'
-    * Sea port? 17:19 and where the sea-beast emerges?
-    * Is the great prostitute 17:18
-    * Judged because she judged gods people
-* The 3.5 days 11:9
-    * Death of the 2 witnesses
-    * No burial
-    * Resurrected after 3.5d
-* The severe earthquake 11:13
-* 7th trumpet / 3rd woe 11:15
-    * God begins to reign
-    * first job when reigning: Time for judging the dead
-* The woman 12:1
+    * Death of the 2 witnesses 11:9
+        * 3.5 days = broken 7 = beast's success is brief and broken
+        * No burial = deep insult at the time
+        * 7000 dead = like 7000 faithful in [1 Kings 19:18]? Payback for some 7000 faithful who were persecuted?
+* The woman [12:1]
     * Probably Israel (because jesus was born of israelite heritage, and has crown of 12, 12 tribes?)
+        * In some sense 'Gods People' as in her offspring confess Jesus [12:17]
     * Refers to Sun/Moon/11 stars in [Genesis 37](https://www.bible.com/bible/111/GEN.37.NIV)
         * Sun = Dad (Jacob aka Israel), Moon = Mum / Rachel, 11 = brothers / tribes of israel - 12th star would be Joseph himself [Gen 37:10]
     * Sun-clothed (probably Jacob/Israel)
@@ -334,15 +324,17 @@ TODO flesh out below:
         * Underfoot normally means dominion, but if it's his mum... hmm.
     * Crown of 12 stars (tribes likely / apostles maybe)
     * Some say it's Mary because pregnant with Jesus, but Israel also birthed Jesus too.
-    * Pregnant with son who is Jesus because of iron scepter / rod 12:5 19:15
+    * Pregnant with son who is Jesus because of iron scepter / rod [12:5] [19:15]
     * Given 2 wings of great eagle to escape [12:14]
         * Symbol of gods provision for protection
-    * Woman fled to wilderness for 1260 days looked after by god
-        * Same 1260 as the 2 witnesses?
-        * Are the 2 witnesses the woman and the son?
-        * time, times, and half a time = 3.5 years [Daniel 7:25]
+    * Woman fled to wilderness for 1260d/3.5y [12:6] looked after by god
         * 1260 / 3.5 = 360 days in a year = common back then
         * 3.5 = half of seven = known as "broken seven" = broken / incomplete / temporary / time that is limited by God
+    * Two women: Contrasts vs the 'great prostitute' in [17:5]
+        * Israel (Gods people) vs Babylon (Evil people)
+
+TODO flesh out below:
+
 * Red dragon/snake/devil/satan/the accuser [12:3]
     * 7 heads
     * 7 crowns
@@ -425,6 +417,13 @@ TODO flesh out below:
         * Great city 3 parts (jew/christian/islam?)
         * 40kg hail 16:21
 * Armagedddon kings gathering place 16:16
+* Great city = babylon = rome
+    * rules the kings of earth
+    * sits on 7 hills?
+        * Probable ancient rome because it was known as 'city of seven hills'
+    * Sea port? 17:19 and where the sea-beast emerges?
+    * Is the great prostitute 17:18
+    * Judged because she judged gods people
 * Great Prostitute 17:1
     * Adultery signifies not being with god?
     * Golden cup full of filth 17:4
