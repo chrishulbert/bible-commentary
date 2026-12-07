@@ -315,7 +315,8 @@ _Mainly in order of appearance, grouped for clarity_
         * 7000 dead = like 7000 faithful in [1 Kings 19:18]? Payback for some 7000 faithful who were persecuted?
 * The woman [12:1]
     * Probably Israel (because jesus was born of israelite heritage, and has crown of 12, 12 tribes?)
-        * In some sense 'Gods People' as in her offspring confess Jesus [12:17]
+        * In a sense 'Gods People' as in her offspring confess Jesus [12:17]
+        * Israel and the church as one continuous faithful people of God.
     * Refers to Sun/Moon/11 stars in [Genesis 37](https://www.bible.com/bible/111/GEN.37.NIV)
         * Sun = Dad (Jacob aka Israel), Moon = Mum / Rachel, 11 = brothers / tribes of israel - 12th star would be Joseph himself [Gen 37:10]
     * Sun-clothed (probably Jacob/Israel)
@@ -332,15 +333,29 @@ _Mainly in order of appearance, grouped for clarity_
         * 3.5 = half of seven = known as "broken seven" = broken / incomplete / temporary / time that is limited by God
     * Two women: Contrasts vs the 'great prostitute' in [17:5]
         * Israel (Gods people) vs Babylon (Evil people)
+* Red dragon/snake/devil/satan/the accuser [12:3]
+    * Red = the colour of bloodshed
+    * 7 heads
+        * Dragon and beast share this feature
+        * "The seven heads are seven mountains on which the woman is seated" [17:9]
+            * But that describes the Beast - does it apply to the dragon too?
+            * Rome was famous for being the city of 7 hills
+        * 7 crowns / diadems on the heads
+            * Counterfeit of God's authority
+    * 10 horns = 10 kings
+        * Dragon and beast share this feature
+        * Like beast 4 which says 10 horns are 10 kings [Daniel 7:7 7:24]
+        * "The ten horns that you saw are ten kings, who have not yet received their kingdoms" [Rev 17:12]
+            * But that describes the Beast - does it apply to the dragon too?
+    * Tail swept 1/3 stars out of sky to earth [12:4]
+        * Tail = deception, in a few places in the bible and in ancient writings.
+            * Fits with [12:9] saying satan deceives
+        * Stars = angels usually
+            * Satan's angels [12:7]
+        * Satan was thrown from heaven and convinced 1/3 of the angels to join him, they became demons.
 
 TODO flesh out below:
 
-* Red dragon/snake/devil/satan/the accuser [12:3]
-    * 7 heads
-    * 7 crowns
-    * 10 horns
-    * Tail swept 1/3 stars out of sky to earth
-        * Has angels v7
     * Devouring child
     * Woman's Son male rule all nations with iron scepter / iron rod
         * Same as jesus 19:15
