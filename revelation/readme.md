@@ -353,14 +353,22 @@ _Mainly in order of appearance, grouped for clarity_
         * Stars = angels usually
             * Satan's angels [12:7]
         * Satan was thrown from heaven and convinced 1/3 of the angels to join him, they became demons.
+* The great eagle [12:14]
+    * Definitive article 'the' makes it sound like a famous eagle
+    * Probably God as eagle [Deuteronomy 32:11-12] [Psalm 91:4]
+* River from snake's mouth [12:15]
+    * Maybe river of attacking armies/etc [like Psalm 124:4 and many others]
+    * Lots of examples of power coming from mouths in revelation
+        * Jesus sword in mouth [1:16]
+        * Witnesses breathing fire [11:5]
+        * Horses breathing fire [9:17]
+    * Swallowed by earth [12:16]
+        * Some sort of natural disaster befalls satan's armies?
+        * Like the earth swallowing Korah's rebels [Numbers 16:32]
+        * Like the earth swallowing Egyptians in the water [Exodus 15:12]
 
 TODO flesh out below:
 
-    * Devouring child
-    * Woman's Son male rule all nations with iron scepter / iron rod
-        * Same as jesus 19:15
-    * Child taken to god
-    * Spews a river that earth swallows 12:15
 * Michael 12:7
     * Angel leader
 * Main/Sea Beast 13:1
@@ -385,6 +393,7 @@ TODO flesh out below:
     * Subordinate to dragon, given power/throne/authority
     * 42 months of authority = 3.5y
     * 17:3
+    * Beast represents violence, as opposed to prophet about deception
 * Seconday/Earth beast aka false prophet 13:11
     * 2 horns like lamb
     * Spoke like dragon
@@ -395,6 +404,7 @@ TODO flesh out below:
     * Makes animated image of first beast
     * Requires everyone have mark on right hand or forehead
         * Name of beast/number of its name/number of a man/666
+    * Prophet represents deception as opposed to Beast being about violence.
 * Mount Zion [14:1]
 * The New Song [14:2]
     * Nobody else could learn it
