@@ -6,6 +6,8 @@
 
 _Mainly in order of appearance, grouped for clarity_
 
+TODO summary of the big players
+
 * Seven Churches / Spirits / Lamps [1:4](https://www.bible.com/bible/113/REV.1.NIVUK)
     * Golden Lampstands [1:12, 20](https://www.bible.com/bible/113/REV.1.NIVUK)
         * Are the seven churches (said explicitly)
@@ -366,34 +368,45 @@ _Mainly in order of appearance, grouped for clarity_
         * Some sort of natural disaster befalls satan's armies?
         * Like the earth swallowing Korah's rebels [Numbers 16:32]
         * Like the earth swallowing Egyptians in the water [Exodus 15:12]
-
-TODO flesh out below:
-
-* Michael 12:7
-    * Angel leader
-* Main/Sea Beast 13:1
-    * Not the dragon
-    * Pretty sure this is the 'main' beast when it isn't made specific later.
+* Michael [12:7]
+    * Archangel (perhaps the only archangel) [Jude 9]
+* The Beast / main beast / sea beast [13:1]
+    * A political-military power empowered by satan to persecute gods people
+        * Beast represents violence, as opposed to prophet about deception
+    * Maybe Beast = Rome's imperial power
+    * Pretty sure this is the 'main' beast when it isn't made specific later if it's the sea vs earth beast.
     * 10 horns + crowns
-        * 10 kings not yet given a kingdom 17:12
+        * 10 kings not yet given a kingdom [17:12]
         * Will have 1 hour authority
             * Is this the hour of gods judgement? [14:7]
             * Is this the hour that babylon is destroyed in? [18:17]
-        * Will hate the prostitute 17:16
+        * Will hate the prostitute [17:16]
     * 7 blasphemous heads
-        * One fatal sword wound but healed
-        * 7 heads are hills where great prostitute sits 17:9
-        * 7 heads are 7 kings 17:10
+        * One has mortal sword wound but healed [13:3]
+        * 7 heads are hills where great prostitute sits [17:9]
+            * Rome was known as having 7 hills
+        * 7 heads are 7 kings [17:10]
             * 5 fallen
             * 1 'is' eg currently reigning?
             * 1 is coming but will be brief
-    * Leopard body?
-    * Bear feet
-    * Lion mouth
-    * Subordinate to dragon, given power/throne/authority
+    * Matches Dan 7's 4 beasts combined to one:
+        * Leopard body
+            * Daniel 7:6
+            * Leopard = ambush predator [Jer 5:6] [Hos 13:7]
+        * Bear feet
+            * Daniel 7:5
+            * Feet trample = they trample victims
+        * Lion mouth
+            * Daniel 7:4
+            * King of beast
+            * Mouths are the center of power in Revelation
+    * Subordinate to satan/dragon, given power/throne/authority
     * 42 months of authority = 3.5y
-    * 17:3
-    * Beast represents violence, as opposed to prophet about deception
+    * The great prostitute is the rider of the Beast [17:3]
+        * Further hinting about them being closely associated thus both being Rome
+
+TODO flesh out below:
+
 * Seconday/Earth beast aka false prophet 13:11
     * 2 horns like lamb
     * Spoke like dragon
@@ -443,6 +456,7 @@ TODO flesh out below:
         * 40kg hail 16:21
 * Armagedddon kings gathering place 16:16
 * Great city = babylon = rome
+    * Probably Rome's culture/wealth
     * rules the kings of earth
     * sits on 7 hills?
         * Probable ancient rome because it was known as 'city of seven hills'
@@ -456,6 +470,7 @@ TODO flesh out below:
     * mother of prostitutes and abominations
     * Drunk on blood of martyrs
     * Is the great city that rules the earth 17:18
+    * Rides the beast [17:3]
 * Wedding supper 19:9
 * Birds' great supper 19:17
     * Sent from angel
