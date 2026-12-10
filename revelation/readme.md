@@ -404,20 +404,34 @@ TODO summary of the big players
     * 42 months of authority = 3.5y
     * The great prostitute is the rider of the Beast [17:3]
         * Further hinting about them being closely associated thus both being Rome
+* The False Prophet / Secondary beast / Earth beast [13:11]
+    * 2 horns like lamb
+        * Imitating the lamb (Jesus') appearance, like a false prophet would
+        * "Watch out for _false prophets_. They come to you in _sheep’s_ clothing" [Matthew 7:15]
+    * Spoke like dragon
+        * Looked like a lamb, but spoke lies
+        * Prophet represents deception (the main beast represents violence)
+    * Subordinate to sea-beast [13:12]
+    * Makes signs eg fire fall [13:13]
+        * Counterfeiting the proof-of-legit-prophet sign of elijah [1 Kings 18:38]
+        * Counterfeit of the pentecost fire possibly?
+        * Deceives everyone
+    * Makes animated image of first beast [13:14]
+        * The ancient 'imperial cult' practice, eg roman provinces never saw the emperor, so they had statues for people to worship in place of the actual emperor.
+        * Like the gold statue in [Daniel 3]
+    * Requires everyone have brand/mark on right hand or forehead
+        * The brand is a counterfeit of God's seal on his people's foreheads [7:2]
+            * Gods seal is only forehead, eg full commitment
+            * Satan's brand is forehead (full commitment), or right hand (perhaps signifying practical compliance).
+        * Name of beast/number of its name/number of a man/666, options for interpreting this:
+            * 6 just falls short of 7, eg an inferior imitation of god
+            * 3 6's eg dragon+beast+false prophet
+            * Nero Caesar = Nrwn Qsr in hebrew = each letter had a standard value before digits were invented, adding them becomes 666
+                * - Requires hebrew knowledge even though revelation written in greek 
+                * + 616 is in some manuscripts which works too for the latin way of spelling nero
 
 TODO flesh out below:
 
-* Seconday/Earth beast aka false prophet 13:11
-    * 2 horns like lamb
-    * Spoke like dragon
-    * Subordinate to sea-beast
-    * Makes signs eg fire fall v13
-    * Probably the 'false prophet'
-    * Deceives using signs
-    * Makes animated image of first beast
-    * Requires everyone have mark on right hand or forehead
-        * Name of beast/number of its name/number of a man/666
-    * Prophet represents deception as opposed to Beast being about violence.
 * Mount Zion [14:1]
 * The New Song [14:2]
     * Nobody else could learn it
@@ -500,3 +514,5 @@ TODO flesh out below:
 * No more curse 22:3
 * Robes 22:14
     * Robe signifies holy works? Washing them 22:14 eg cleaning up the sin in your life?
+
+TODO antichrist
